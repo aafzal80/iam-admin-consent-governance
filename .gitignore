@@ -1,0 +1,13 @@
+# --- Virtual environment (Python) ---
+.venv/
+
+# --- Python bytecode caches ---
+*.pyc
+__pycache__/
+
+# --- Evidence exports we don't want in Git history ---
+evidence/*.csv
+evidence/*.json
+
+# --- Secrets file (NEVER commit secrets) ---
+.env

@@ -1,0 +1,1 @@
+“users can’t grant app permissions; all via admin workflow”
